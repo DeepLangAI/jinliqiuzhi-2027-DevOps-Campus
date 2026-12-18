@@ -1,8 +1,8 @@
 # 2027 运维技术支持校招岗位清单（每日更新）
 
-最近 30 天企业官网新发布的运维技术支持方向的校招岗位，共 126 个，每天自动更新。
+最近 30 天企业官网新发布的运维技术支持方向的校招岗位，共 113 个，每天自动更新。
 
-最近更新：2026-12-17（北京时间）
+最近更新：2026-12-18（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_devops_campus)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -28,24 +28,26 @@
 | 电气自动化 | [电气自动化校招](https://github.com/DeepLangAI/jinliqiuzhi-2027-Electrical-Campus) | — |
 | 汽车 | [汽车校招](https://github.com/DeepLangAI/jinliqiuzhi-2027-Automotive-Campus) | — |
 | 生物医药 | [生物医药校招](https://github.com/DeepLangAI/jinliqiuzhi-2027-Biopharma-Campus) | — |
-| 全部方向 | [近 7 天新岗位汇总](https://github.com/DeepLangAI/jinliqiuzhi-2027-Campus-Jobs) | |
+| 全部方向 | [近 7 天新岗位汇总（校招/社招/实习）](https://github.com/DeepLangAI/jinliqiuzhi-2027-Jobs) | |
 
 ## 目录
 
-- [运维工程师](#运维工程师)（48）
+- [运维工程师](#运维工程师)（43）
 - [IT技术支持](#it技术支持)（19）
-- [网络安全](#网络安全)（17）
-- [网络工程师](#网络工程师)（7）
-- [运维开发工程师](#运维开发工程师)（5）
-- [系统安全](#系统安全)（4）
+- [网络安全](#网络安全)（16）
+- [网络工程师](#网络工程师)（6）
+- [运维开发工程师](#运维开发工程师)（4）
+- [系统安全](#系统安全)（3）
 - [技术文档工程师](#技术文档工程师)（2）
-- [系统工程师](#系统工程师)（2）
-- [其他](#其他)（22）
+- [系统管理员](#系统管理员)（1）
+- [其他](#其他)（19）
 
 ## 运维工程师
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
+| 国能浚县生物发电 | 生产运行-信息技术类 | 鹤壁 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1213662.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88) |
+| 国能浚县生物发电 | 生产运行-信息技术类 | 鹤壁 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1213617.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 国电投共享服务 | 运营管理岗 | 苏州 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1211473.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 国电投共享服务 | 运营管理岗 | 苏州 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1211430.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 上海电力 | 上电投资-数智化工程师 | 上海 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1196974.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88) |
@@ -80,20 +82,13 @@
 | 江药集团 | 系统运维工程师 | 南昌 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1162706.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 江西省政大检测 | 信息部人员 | 南昌 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1162640.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 中国电气装备集团 | 产品设计（博士） | 许昌 | 2026-11-21 | — | [投递](https://jinliqiuzhi.com/jobs/1160455.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| 中国电气装备集团 | 产品设计（博士） | 许昌 | 2026-11-21 | — | [投递](https://jinliqiuzhi.com/jobs/1160223.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88) |
+| 中国电气装备集团 | 产品设计（博士） | 许昌 | 2026-11-21 | — | [投递](https://jinliqiuzhi.com/jobs/1160162.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 中国电气装备集团 | 产品设计（博士） | 成都 | 2026-11-21 | — | [投递](https://jinliqiuzhi.com/jobs/1160411.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 康龙化成科技发展 | 2027-本科-IDT运维工程师-西安 | 西安 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1160807.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 中冶建筑研究总院 | 运维工程师-2027校招 | 天津 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1161047.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 中冶建筑研究总院 | 运维工程师-2027校招 | 天津 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1160297.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 量旋科技 | 基础设施部署与运维工程师 | 深圳 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1161728.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 山西太钢医疗 | 网信部(J20336) | 太原 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1157899.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| 移远通信 | 27届校招-助理运维工程师 | — | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1153875.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| MiniMax | GPU 集群服务器工程师-2027届 | 北京、上海 | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1153680.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| MiniMax | GPU 集群服务器工程师-2027届 | 北京、上海 | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1153600.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| 中国原子能科学研究院 | 信息系统运维岗(J31539) | 北京 | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1153551.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| 中国原子能科学研究院 | 信息系统运维岗(J31539) | 北京 | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1153510.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| 上海核工程研究设计院 | 云平台资源管理岗(J10682) | 上海 | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1153097.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| 上海核工程研究设计院 | 云平台资源管理岗(J10682) | 上海 | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1153074.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 
 ## IT技术支持
 
@@ -139,7 +134,6 @@
 | 中国东方电气集团 | 智能制造技术（信息化） | 广州 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1172478.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8) |
 | 新疆中远海运物流供应链 | IT\网络运维、安全 | 乌鲁木齐 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1172265.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8) |
 | 中国工业互联网研究院 | 技术岗1(2027年) | 北京 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1166658.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8) |
-| 中国移动 | 中移量子-信息安全工程方向(006011) | 合肥 | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1154705.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8) |
 
 ## 网络工程师
 
@@ -151,7 +145,6 @@
 | 中邮建技术 | 智算工程师 | — | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1182315.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E7%BD%91%E7%BB%9C%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 中国平安 | 网络运维工程师 | 深圳 | 2026-11-25 | — | [投递](https://jinliqiuzhi.com/jobs/1167473.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E7%BD%91%E7%BB%9C%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 美凯龙 | 初级网络工程师 | 上海 | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1155883.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E7%BD%91%E7%BB%9C%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| 奕源科技 | 网络架构工程师 | 珠海 | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1154383.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E7%BD%91%E7%BB%9C%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 
 ## 运维开发工程师
 
@@ -161,7 +154,6 @@
 | 上海电力 | 上电投资-数智化工程师 | 上海 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1197039.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%BC%80%E5%8F%91%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 北电数智 | 云平台交付工程师 | 北京 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1186221.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%BC%80%E5%8F%91%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 华曦达 | 27届-部署工程师 | 深圳 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1164617.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%BC%80%E5%8F%91%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| 长江证券 | 运维研发岗(J11267) | 武汉 | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1154583.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E8%BF%90%E7%BB%B4%E5%BC%80%E5%8F%91%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 
 ## 系统安全
 
@@ -170,7 +162,6 @@
 | 大华 | 【研发中心】2027届网络安全工程师（产品安全方向）(J24838) | 杭州 | 2026-12-09 | — | [投递](https://jinliqiuzhi.com/jobs/1200583.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E7%B3%BB%E7%BB%9F%E5%AE%89%E5%85%A8) |
 | 博世 | JMP-AI Security Engineer（XC） | 苏州、上海 | 2026-12-08 | — | [投递](https://jinliqiuzhi.com/jobs/1198805.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E7%B3%BB%E7%BB%9F%E5%AE%89%E5%85%A8) |
 | 卡斯柯信号 | 12.软件安全工程师 | 上海 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1158826.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E7%B3%BB%E7%BB%9F%E5%AE%89%E5%85%A8) |
-| 中国移动 | 中移量子-密码工程方向(006010) | 合肥 | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1154706.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E7%B3%BB%E7%BB%9F%E5%AE%89%E5%85%A8) |
 
 ## 技术文档工程师
 
@@ -179,17 +170,18 @@
 | 徐工 | 技术文档开发助理工程师 | — | 2026-12-07 | — | [投递](https://jinliqiuzhi.com/jobs/1194910.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E6%8A%80%E6%9C%AF%E6%96%87%E6%A1%A3%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 | 飞速创新 | 技术文档助理工程师(J12226) | 上海 | 2026-12-07 | — | [投递](https://jinliqiuzhi.com/jobs/1196939.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E6%8A%80%E6%9C%AF%E6%96%87%E6%A1%A3%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 
-## 系统工程师
+## 系统管理员
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
-| 航天新长征大道科技 | 系统集成工程师 | 北京 | 2026-11-26 | — | [投递](https://jinliqiuzhi.com/jobs/1173560.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E7%B3%BB%E7%BB%9F%E5%B7%A5%E7%A8%8B%E5%B8%88) |
-| 武汉光谷航天三江激光产业技术研究院 | 信息化基础设施建设工程师 | 武汉 | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1153004.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E7%B3%BB%E7%BB%9F%E5%B7%A5%E7%A8%8B%E5%B8%88) |
+| 中外运集装箱运输 | 系统管理(J10268) | 上海 | 2026-12-07 | — | [投递](https://jinliqiuzhi.com/jobs/1195841.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E7%B3%BB%E7%BB%9F%E7%AE%A1%E7%90%86%E5%91%98) |
 
 ## 其他
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
+| 国家电投集团江西电力 | 计算机、电子信息类岗位 | 汕头 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1213659.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=other) |
+| 国家电投集团江西电力 | 计算机、电子信息类岗位 | 汕头 | 2026-12-17 | — | [投递](https://jinliqiuzhi.com/jobs/1213615.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=other) |
 | 中华联合财产保险股份有限公司温州中心支公司 | 信息技术岗 | 温州 | 2026-12-12 | — | [投递](https://jinliqiuzhi.com/jobs/1205321.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=other) |
 | 张家口银行 | 科技信息岗-张家口市 | 张家口 | 2026-12-11 | — | [投递](https://jinliqiuzhi.com/jobs/1205259.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=other) |
 | 张家口银行 | 科技信息岗-万全区 | 张家口 | 2026-12-11 | — | [投递](https://jinliqiuzhi.com/jobs/1205258.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=other) |
@@ -204,14 +196,9 @@
 | 新华社 | 技术人员 | — | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1168198.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=other) |
 | 深圳市科皓信息技术 | 技术支持工程师 | 南昌 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1163490.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=other) |
 | 江西佳时特数控 | 信息化管培生 | 南昌 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1162687.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=other) |
-| 中国电气装备集团 | 产品设计（博士） | 许昌 | 2026-11-21 | — | [投递](https://jinliqiuzhi.com/jobs/1160162.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=other) |
 | 中核运维技术 | 技术支持工程师（海南项目部）(J31563) | 昌江 | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1157818.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=other) |
 | 中核运维技术 | 技术支持工程师（田湾项目部）(J31555) | 连云港 | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1157807.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=other) |
-| 西部矿业 | 信息化工程师（博士研究生） | 西宁 | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1154534.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=other) |
-| 均胜电子 | 【27届校招】AIS全球IT与AI数字化管培生 | — | 2026-11-19 | — | [投递](https://jinliqiuzhi.com/jobs/1153863.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=other) |
-| 中远海运科技 | 云计算数据库工程师（云中心27年校招） | 上海 | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1153855.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=DBA) |
-| 中远海运科技 | 云计算数据库工程师（云中心27年校招） | 上海 | 2026-11-18 | — | [投递](https://jinliqiuzhi.com/jobs/1153175.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=DBA) |
-| 中外运集装箱运输 | 系统管理(J10268) | 上海 | 2026-12-07 | — | [投递](https://jinliqiuzhi.com/jobs/1195841.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E7%B3%BB%E7%BB%9F%E7%AE%A1%E7%90%86%E5%91%98) |
+| 航天新长征大道科技 | 系统集成工程师 | 北京 | 2026-11-26 | — | [投递](https://jinliqiuzhi.com/jobs/1173560.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_devops_campus&utm_content=%E7%B3%BB%E7%BB%9F%E5%B7%A5%E7%A8%8B%E5%B8%88) |
 
 ## 说明
 
